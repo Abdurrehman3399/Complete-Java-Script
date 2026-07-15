@@ -1,50 +1,32 @@
-// // Arithmetic Operator
+// Selecting elements
 
-// let a = 5;
-// let b = 7;
+let heading = document.getElementById("heading");
+let topic = document.querySelector(".heading-class");
+let paragraph = document.getElementById("content");
+let button = document.getElementById("btn");
 
-// console.log("a =" ,a, "b = " , b);
-// console.log ("a + b =", a + b )
-// console.log("a - b =" ,a - b)
-// console.log("a * b =" , a * b)
-// console.log ("a / b =" , a /b)
+// Print elements in console
 
-// // camparisional operatorX
-//  let  a = 5
-//  let b = 7
-//  console.log (5 > 7) 
+console.log(heading);
+console.log(topic);
+console.log(paragraph);
 
+// Change heading text
 
+heading.innerText = "DOM Demo by Apna College";
 
-// //  logical operatoperX
-// let a = 90
-// let b = 80
+// Button click event
 
-// console.log("cond1 || cond2 ", a === b || a < b)
+button.onclick = function () {
 
-// conditional statements
-// let age = 16
-// if(age>18) {
-//     console.log ("You Can vote")
-// }  
-// print 1 to 5 
+    paragraph.innerHTML =
+        "You clicked the button! <br><br>Welcome to JavaScript DOM.";
 
-// for (let count = 1 ; count <= 5 ; count ++) {
-//     console.log ("Apna college");
+    paragraph.style.backgroundColor = "lightgreen";
+    paragraph.style.color = "black";
 
+    topic.style.backgroundColor = "orange";
+    topic.style.color = "white";
 
-// }
-// //Calculate sum 1 to 5 ; 
-// let sum = 0 ; 
-// for (let i =1 ; i <=5 ; i ++) {
-//     sum = sum + i;
-
-// }
-// console.log("sum =", sum)
-// console.log("loop is ended");
-// strings 
-let str  = "apna"
-let str2 = "coloege"
-//Templete Literals 
-let str = "Apna/tCollege"
-console.log(str.length)
+    button.innerText = "Clicked!";
+};
